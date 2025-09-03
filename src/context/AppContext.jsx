@@ -6,7 +6,8 @@ export const AppContext = createContext();
 
 export const AppContextProvider = ({ children }) => {
   // const backendUrl = "https://job-portal-49q0.onrender.com";
-  const backendUrl = "https://job-hunting-backend-three.vercel.app/";
+const backendUrl = "https://job-hunting-backend-three.vercel.app";
+
 
   const [searchFilter, setSearchFilter] = useState({ title: "", location: "" });
   const [isSearched, setIsSearched] = useState(false);
